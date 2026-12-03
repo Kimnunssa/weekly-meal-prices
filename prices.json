@@ -2,8 +2,8 @@
  "v": 1,
  "source": "한국소비자원 참가격 · KAMIS 농산물유통정보",
  "surveyDay": "2026-10-23",
- "kamisDay": "2026-12-02",
- "fetchedAt": "2026-12-02T16:38:54.656Z",
+ "kamisDay": "2026-12-03",
+ "fetchedAt": "2026-12-03T20:56:58.594Z",
  "items": {
   "kimchi": {
    "unitPrice": 9.368,
@@ -106,207 +106,207 @@
    "n": 160
   },
   "rice": {
-   "unitPrice": 3.429,
+   "unitPrice": 3.439,
    "scope": "kamis",
    "n": 1
   },
   "sweetpotato": {
-   "unitPrice": 4.987,
+   "unitPrice": 4.933,
    "scope": "kamis",
    "n": 1
   },
   "potato": {
-   "unitPrice": 3.51,
+   "unitPrice": 3.6,
    "scope": "kamis",
    "n": 1
   },
   "cabbage": {
-   "unitPrice": 1.987,
+   "unitPrice": 1.926,
    "scope": "kamis",
    "n": 1
   },
   "spinach": {
-   "unitPrice": 11.22,
+   "unitPrice": 10.85,
    "scope": "kamis",
    "n": 1
   },
   "ssamchae": {
-   "unitPrice": 11.61,
+   "unitPrice": 11.64,
    "scope": "kamis",
    "n": 1
   },
   "cucumber": {
-   "unitPrice": 5.415,
+   "unitPrice": 5.979,
    "scope": "kamis",
    "n": 1
   },
   "zucchini": {
-   "unitPrice": 5.703,
+   "unitPrice": 6.123,
    "scope": "kamis",
    "n": 1
   },
   "tomato": {
-   "unitPrice": 4.157,
+   "unitPrice": 4.78,
    "scope": "kamis",
    "n": 1
   },
   "radish": {
-   "unitPrice": 1.249,
+   "unitPrice": 1.321,
    "scope": "kamis",
    "n": 1
   },
   "carrot": {
-   "unitPrice": 4.61,
+   "unitPrice": 4.28,
    "scope": "kamis",
    "n": 1
   },
   "chili": {
-   "unitPrice": 12.14,
+   "unitPrice": 12.21,
    "scope": "kamis",
    "n": 1
   },
   "kkwari": {
-   "unitPrice": 15.42,
+   "unitPrice": 14.08,
    "scope": "kamis",
    "n": 1
   },
   "onion": {
-   "unitPrice": 2.217,
+   "unitPrice": 2.332,
    "scope": "kamis",
    "n": 1
   },
   "scallion": {
-   "unitPrice": 2.761,
+   "unitPrice": 2.877,
    "scope": "kamis",
    "n": 1
   },
   "jjokpa": {
-   "unitPrice": 5.25,
+   "unitPrice": 5.508,
    "scope": "kamis",
    "n": 1
   },
   "eggplant": {
-   "unitPrice": 7.156,
+   "unitPrice": 6.571,
    "scope": "kamis",
    "n": 1
   },
   "minari": {
-   "unitPrice": 18.78,
+   "unitPrice": 19.92,
    "scope": "kamis",
    "n": 1
   },
   "kkaennip": {
-   "unitPrice": 27.68,
+   "unitPrice": 28.52,
    "scope": "kamis",
    "n": 1
   },
   "buchu": {
-   "unitPrice": 9.5,
+   "unitPrice": 10.54,
    "scope": "kamis",
    "n": 1
   },
   "pepper": {
-   "unitPrice": 8.527,
+   "unitPrice": 7.993,
    "scope": "kamis",
    "n": 1
   },
   "napa": {
-   "unitPrice": 3.536,
+   "unitPrice": 3.003,
    "scope": "kamis",
    "n": 1
   },
   "broccoli": {
-   "unitPrice": 5.345,
+   "unitPrice": 4.708,
    "scope": "kamis",
    "n": 1
   },
   "mushroom": {
-   "unitPrice": 5.79,
+   "unitPrice": 5.95,
    "scope": "kamis",
    "n": 1
   },
   "enoki": {
-   "unitPrice": 3.547,
+   "unitPrice": 3.2,
    "scope": "kamis",
    "n": 1
   },
   "apple": {
-   "unitPrice": 6.051,
+   "unitPrice": 5.875,
    "scope": "kamis",
    "n": 1
   },
   "pear": {
-   "unitPrice": 5.61,
+   "unitPrice": 5.62,
    "scope": "kamis",
    "n": 1
   },
   "grape": {
-   "unitPrice": 5.498,
+   "unitPrice": 6.441,
    "scope": "kamis",
    "n": 1
   },
   "tangerine": {
-   "unitPrice": 4.048,
+   "unitPrice": 3.984,
    "scope": "kamis",
    "n": 1
   },
   "persimmon": {
-   "unitPrice": 6.149,
+   "unitPrice": 6.316,
    "scope": "kamis",
    "n": 1
   },
   "banana": {
-   "unitPrice": 3.21,
+   "unitPrice": 3.14,
    "scope": "kamis",
    "n": 1
   },
   "avocado": {
-   "unitPrice": 8.745,
+   "unitPrice": 9.1,
    "scope": "kamis",
    "n": 1
   },
   "pork": {
-   "unitPrice": 15.92,
+   "unitPrice": 15.88,
    "scope": "kamis",
    "n": 1
   },
   "porkbelly": {
-   "unitPrice": 27.89,
+   "unitPrice": 27.77,
    "scope": "kamis",
    "n": 1
   },
   "porkneck": {
-   "unitPrice": 26.08,
+   "unitPrice": 26.09,
    "scope": "kamis",
    "n": 1
   },
   "egg": {
-   "unitPrice": 314.917,
+   "unitPrice": 315.017,
    "scope": "kamis",
    "n": 2
   },
   "mackerel": {
-   "unitPrice": 15.043,
+   "unitPrice": 16.507,
    "scope": "kamis",
    "n": 1
   },
   "squid": {
-   "unitPrice": 17.876,
+   "unitPrice": 20.5,
    "scope": "kamis",
    "n": 1
   },
   "anchovy": {
-   "unitPrice": 36.08,
+   "unitPrice": 35.9,
    "scope": "kamis",
    "n": 1
   },
   "oyster": {
-   "unitPrice": 25.76,
+   "unitPrice": 24.296,
    "scope": "kamis",
    "n": 1
   },
   "kkotge": {
-   "unitPrice": 16.437,
+   "unitPrice": 16.341,
    "scope": "kamis",
    "n": 1
   }
