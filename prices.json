@@ -2,8 +2,8 @@
  "v": 1,
  "source": "한국소비자원 참가격 · KAMIS 농산물유통정보",
  "surveyDay": "2026-10-23",
- "kamisDay": "2026-12-15",
- "fetchedAt": "2026-12-15T15:19:58.630Z",
+ "kamisDay": "2026-12-16",
+ "fetchedAt": "2026-12-16T09:28:20.389Z",
  "items": {
   "kimchi": {
    "unitPrice": 9.368,
@@ -106,12 +106,12 @@
    "n": 160
   },
   "rice": {
-   "unitPrice": 3.443,
+   "unitPrice": 3.422,
    "scope": "kamis",
    "n": 1
   },
   "sweetpotato": {
-   "unitPrice": 5.127,
+   "unitPrice": 5.113,
    "scope": "kamis",
    "n": 1
   },
@@ -121,157 +121,157 @@
    "n": 1
   },
   "cabbage": {
-   "unitPrice": 1.844,
+   "unitPrice": 1.827,
    "scope": "kamis",
    "n": 1
   },
   "spinach": {
-   "unitPrice": 11.91,
+   "unitPrice": 11.68,
    "scope": "kamis",
    "n": 1
   },
   "ssamchae": {
-   "unitPrice": 12.12,
+   "unitPrice": 12.48,
    "scope": "kamis",
    "n": 1
   },
   "cucumber": {
-   "unitPrice": 7.774,
+   "unitPrice": 7.998,
    "scope": "kamis",
    "n": 1
   },
   "zucchini": {
-   "unitPrice": 7.61,
+   "unitPrice": 8.073,
    "scope": "kamis",
    "n": 1
   },
   "tomato": {
-   "unitPrice": 4.164,
+   "unitPrice": 4.052,
    "scope": "kamis",
    "n": 1
   },
   "radish": {
-   "unitPrice": 1.332,
+   "unitPrice": 1.213,
    "scope": "kamis",
    "n": 1
   },
   "carrot": {
-   "unitPrice": 4.245,
+   "unitPrice": 4.226,
    "scope": "kamis",
    "n": 1
   },
   "chili": {
-   "unitPrice": 13.59,
+   "unitPrice": 14.17,
    "scope": "kamis",
    "n": 1
   },
   "kkwari": {
-   "unitPrice": 14.37,
+   "unitPrice": 15.03,
    "scope": "kamis",
    "n": 1
   },
   "onion": {
-   "unitPrice": 2.616,
+   "unitPrice": 2.583,
    "scope": "kamis",
    "n": 1
   },
   "scallion": {
-   "unitPrice": 3.255,
+   "unitPrice": 3.278,
    "scope": "kamis",
    "n": 1
   },
   "jjokpa": {
-   "unitPrice": 6.395,
+   "unitPrice": 6.394,
    "scope": "kamis",
    "n": 1
   },
   "eggplant": {
-   "unitPrice": 7.682,
+   "unitPrice": 8.418,
    "scope": "kamis",
    "n": 1
   },
   "minari": {
-   "unitPrice": 18.98,
+   "unitPrice": 18.88,
    "scope": "kamis",
    "n": 1
   },
   "kkaennip": {
-   "unitPrice": 28.62,
+   "unitPrice": 29.54,
    "scope": "kamis",
    "n": 1
   },
   "buchu": {
-   "unitPrice": 12.59,
+   "unitPrice": 12.67,
    "scope": "kamis",
    "n": 1
   },
   "pepper": {
-   "unitPrice": 9.453,
+   "unitPrice": 9.787,
    "scope": "kamis",
    "n": 1
   },
   "napa": {
-   "unitPrice": 3.339,
+   "unitPrice": 3.333,
    "scope": "kamis",
    "n": 1
   },
   "broccoli": {
-   "unitPrice": 4.993,
+   "unitPrice": 4.97,
    "scope": "kamis",
    "n": 1
   },
   "mushroom": {
-   "unitPrice": 5.83,
+   "unitPrice": 5.81,
    "scope": "kamis",
    "n": 1
   },
   "enoki": {
-   "unitPrice": 3.433,
+   "unitPrice": 3.447,
    "scope": "kamis",
    "n": 1
   },
   "apple": {
-   "unitPrice": 6.603,
+   "unitPrice": 6.589,
    "scope": "kamis",
    "n": 1
   },
   "pear": {
-   "unitPrice": 5.684,
+   "unitPrice": 5.701,
    "scope": "kamis",
    "n": 1
   },
   "grape": {
-   "unitPrice": 6.037,
+   "unitPrice": 6.056,
    "scope": "kamis",
    "n": 1
   },
   "tangerine": {
-   "unitPrice": 4.218,
+   "unitPrice": 4.164,
    "scope": "kamis",
    "n": 1
   },
   "persimmon": {
-   "unitPrice": 6.699,
+   "unitPrice": 6.684,
    "scope": "kamis",
    "n": 1
   },
   "banana": {
-   "unitPrice": 3,
+   "unitPrice": 3.03,
    "scope": "kamis",
    "n": 1
   },
   "avocado": {
-   "unitPrice": 9.085,
+   "unitPrice": 8.79,
    "scope": "kamis",
    "n": 1
   },
   "pork": {
-   "unitPrice": 14.99,
+   "unitPrice": 14.98,
    "scope": "kamis",
    "n": 1
   },
   "porkbelly": {
-   "unitPrice": 26.83,
+   "unitPrice": 26.85,
    "scope": "kamis",
    "n": 1
   },
@@ -286,7 +286,7 @@
    "n": 2
   },
   "mackerel": {
-   "unitPrice": 14.09,
+   "unitPrice": 14.17,
    "scope": "kamis",
    "n": 1
   },
@@ -301,12 +301,12 @@
    "n": 1
   },
   "oyster": {
-   "unitPrice": 24.704,
+   "unitPrice": 24.462,
    "scope": "kamis",
    "n": 1
   },
   "kkotge": {
-   "unitPrice": 15.942,
+   "unitPrice": 16.182,
    "scope": "kamis",
    "n": 1
   }
