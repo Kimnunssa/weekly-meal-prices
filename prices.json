@@ -3,7 +3,7 @@
  "source": "한국소비자원 참가격 · KAMIS 농산물유통정보",
  "surveyDay": "2026-10-23",
  "kamisDay": "2026-12-16",
- "fetchedAt": "2026-12-16T09:28:20.389Z",
+ "fetchedAt": "2026-12-17T01:44:42.310Z",
  "items": {
   "kimchi": {
    "unitPrice": 9.368,
@@ -284,31 +284,6 @@
    "unitPrice": 320.2,
    "scope": "kamis",
    "n": 2
-  },
-  "mackerel": {
-   "unitPrice": 14.17,
-   "scope": "kamis",
-   "n": 1
-  },
-  "squid": {
-   "unitPrice": 20.78,
-   "scope": "kamis",
-   "n": 1
-  },
-  "anchovy": {
-   "unitPrice": 35.81,
-   "scope": "kamis",
-   "n": 1
-  },
-  "oyster": {
-   "unitPrice": 24.462,
-   "scope": "kamis",
-   "n": 1
-  },
-  "kkotge": {
-   "unitPrice": 16.182,
-   "scope": "kamis",
-   "n": 1
   }
  }
 }
